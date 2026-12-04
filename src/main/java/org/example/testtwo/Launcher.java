@@ -9,6 +9,9 @@ public class Launcher {
         System.out.println("Test Two");
         System.out.println("They wanted more xd");
 
+        System.out.println("Cloning complete");
+        System.out.println("B)");
+
         Application.launch(HelloApplication.class, args);
     }
 }
